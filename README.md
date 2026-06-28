@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 * ⚡ Fun fact: ...
 -->
 
-### My GitHub Analytics 📊
+### My GitHub Analytic 📊
 
 <p align="center">
   <a href="https://github.com/MasArik09">
